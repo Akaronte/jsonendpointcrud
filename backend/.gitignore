@@ -1,0 +1,7 @@
+node_modules/
+database.sqlite
+data/
+.env
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
